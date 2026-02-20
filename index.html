@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Gabriel Baião | Tratamento da Dor em Bom Jesus - PI</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Configuração de cores personalizadas do Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        medical: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                        },
+                        whatsapp: {
+                            500: '#25D366',
+                            600: '#128C7E',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Fonte do Google (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- CABEÇALHO -->
+    <header class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo / Nome -->
+                <div class="flex items-center gap-2">
+                    <img src="./src/gb-logo-azul.png" alt="Médico Especialista em Dor"
+                        class="w-20 mr-4">
+                    <div>
+                        <h1 class="text-xl font-bold text-medical-900 leading-tight">Dr. Gabriel Baião</h1>
+                        <p class="text-xs text-medical-600 font-medium tracking-wide uppercase">Especialista em Dor</p>
+                    </div>
+                </div>
+
+                <!-- CTA Header (Oculto em telas muito pequenas) -->
+                <div class="hidden sm:block">
+                    <!-- LINK WHATSAPP: Troque o número e o texto aqui -->
+                    <a href="https://wa.me/5589981396444?text=Ol%C3%A1,%20vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Gabriel%20Bai%C3%A3o%20em%20Bom%20Jesus"
+                        target="_blank"
+                        class="inline-flex items-center gap-2 bg-whatsapp-500 hover:bg-whatsapp-600 text-white px-5 py-2.5 rounded-full font-medium transition-colors shadow-md shadow-whatsapp-500/20">
+                        <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        Agendar Consulta
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SEÇÃO PRINCIPAL (HERO) -->
+    <section class="pt-32 pb-16 md:pt-40 md:pb-24 overflow-hidden relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Textos -->
+                <div class="max-w-2xl">
+                    <!-- LOCALIDADE: Troque "Bom Jesus" ao criar novas páginas -->
+                    <div
+                        class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-medical-50 text-medical-800 text-sm font-medium mb-6 border border-medical-100">
+                        <i data-lucide="map-pin" class="w-4 h-4"></i>
+                        Atendimento especializado em Bom Jesus - PI
+                    </div>
+
+                    <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 leading-tight mb-6">
+                        Volte a viver sem dor e recupere a sua <span class="text-medical-600">qualidade de vida.</span>
+                    </h2>
+
+                    <!-- LOCALIDADE: Troque "Bom Jesus" ao criar novas páginas -->
+                    <p class="text-lg md:text-xl text-slate-600 mb-8 leading-relaxed">
+                        O Dr. Gabriel Baião é especialista em tratamentos modernos e minimamente invasivos para dores
+                        crônicas e agudas. Encontre o alívio que você merece, <strong>sem precisar sair de Bom
+                            Jesus.</strong>
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="https://wa.me/5589981396444?text=Ol%C3%A1,%20vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Gabriel%20Bai%C3%A3o%20em%20Bom%20Jesus" target="_blank"
+                            class="inline-flex justify-center items-center gap-2 bg-whatsapp-500 hover:bg-whatsapp-600 text-white px-8 py-4 rounded-full text-lg font-bold transition-transform hover:scale-105 shadow-lg shadow-whatsapp-500/30">
+                            <i data-lucide="message-circle" class="w-6 h-6"></i>
+                            Falar com a Recepção
+                        </a>
+                        <a href="#tratamentos"
+                            class="inline-flex justify-center items-center px-8 py-4 rounded-full text-lg font-medium text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 transition-colors">
+                            Saber mais
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Imagem -->
+                <div class="relative lg:ml-10">
+                    <!-- Círculo de fundo decorativo -->
+                    <div
+                        class="absolute inset-0 bg-medical-100 rounded-full blur-3xl opacity-50 transform translate-x-10 translate-y-10">
+                    </div>
+                    <!-- SUBSTITUIR IMAGEM: Coloque o link da foto do Dr. Gabriel aqui -->
+                    <img src="./src/gb2.jpeg" alt="Médico Especialista em Dor"
+                        class="relative z-10 rounded-2xl shadow-2xl object-cover object-top h-[500px] w-full border-4 border-white">
+
+                    <!-- Badge flutuante -->
+                    <!-- <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-xl shadow-xl z-20 flex items-center gap-4 border border-gray-100">
+                        <div class="bg-medical-50 p-3 rounded-full text-medical-600">
+                            <i data-lucide="shield-check" class="w-8 h-8"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-slate-500 font-medium">Tratamento</p>
+                            <p class="text-slate-900 font-bold">Minimamente Invasivo</p>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TIPOS DE DOR (Tratamentos) -->
+    <section id="tratamentos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Você não precisa aceitar que a dor faça
+                    parte da sua rotina.</h2>
+                <p class="text-lg text-slate-600">Ter dores constantes, acordar cansado ou deixar de fazer o que gosta
+                    não é normal. O tratamento especializado investiga a fundo problemas como:</p>
+            </div>
+
+            <!-- Ajustado para um Grid 2x2 elegante e centralizado -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+
+                <!-- Card 1: Coluna e Hérnia -->
+                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-100 hover:shadow-lg transition-shadow">
+                    <div
+                        class="w-14 h-14 bg-medical-100 text-medical-600 rounded-xl flex items-center justify-center mb-6">
+                        <i data-lucide="activity" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Coluna e Hérnia de Disco</h3>
+                    <p class="text-slate-600">Dores constantes nas costas, pontadas, travamentos na lombar ou aquela dor
+                        que desce irradiando para as pernas (nervo ciático).</p>
+                </div>
+
+                <!-- Card 2: Joelho e Ombro -->
+                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-100 hover:shadow-lg transition-shadow">
+                    <div
+                        class="w-14 h-14 bg-medical-100 text-medical-600 rounded-xl flex items-center justify-center mb-6">
+                        <i data-lucide="bone" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Joelho, Ombro e Articulações</h3>
+                    <p class="text-slate-600">Desgaste, estalos e dificuldade para fazer movimentos simples, como
+                        caminhar, subir escadas ou levantar os braços.</p>
+                </div>
+
+                <!-- Card 3: Fibromialgia e Cansaço -->
+                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-100 hover:shadow-lg transition-shadow">
+                    <div
+                        class="w-14 h-14 bg-medical-100 text-medical-600 rounded-xl flex items-center justify-center mb-6">
+                        <i data-lucide="bed" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Fibromialgia e Cansaço</h3>
+                    <p class="text-slate-600">Dores espalhadas por todo o corpo, sensação de peso e aquele cansaço
+                        extremo de quem dorme a noite toda, mas já acorda exausto.</p>
+                </div>
+
+                <!-- Card 4: Dores Crônicas e Lesões (Mesclado) -->
+                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-100 hover:shadow-lg transition-shadow">
+                    <div
+                        class="w-14 h-14 bg-medical-100 text-medical-600 rounded-xl flex items-center justify-center mb-6">
+                        <i data-lucide="calendar-clock" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Dores Crônicas e Lesões</h3>
+                    <p class="text-slate-600">Aquela dor persistente que já dura meses ou anos, ou que não desaparece
+                        mesmo após tratamentos de lesões antigas e traumas.</p>
+                </div>
+
+            </div>
+
+            <div class="mt-12 text-center">
+                <a href="https://wa.me/5589981396444?text=Ol%C3%A1,%20vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Gabriel%20Bai%C3%A3o%20em%20Bom%20Jesus" target="_blank"
+                    class="inline-flex items-center gap-2 bg-medical-600 hover:bg-medical-700 text-white px-8 py-4 rounded-full text-lg font-bold transition-colors shadow-lg">
+                    Quero descobrir a causa da minha dor
+                    <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE O MÉDICO -->
+    <section class="py-20 bg-medical-900 text-white relative overflow-hidden">
+        <!-- Padrão de fundo -->
+        <div class="absolute inset-0 opacity-10"
+            style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 32px 32px;"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <!-- Imagem Médico -->
+                <div class="order-2 lg:order-1 relative">
+                    <!-- SUBSTITUIR IMAGEM: Foto do Dr. Gabriel no consultório -->
+                    <img src="./src/gb1.jpg"
+                        alt="Dr. Gabriel Baião"
+                        class="rounded-2xl shadow-2xl relative z-10 w-full h-[600px] object-cover object-top border-4 border-medical-800">
+                </div>
+
+                <!-- Texto Médico -->
+                <div class="order-1 lg:order-2">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Conheça o Dr. Gabriel Baião</h2>
+                    <blockquote class="text-xl italic text-medical-100 mb-8 border-l-4 border-medical-500 pl-4">
+                        "Acredito que tratar a dor vai muito além de prescrever remédios; é sobre devolver a vontade de
+                        viver bem."
+                    </blockquote>
+
+                    <p class="text-medical-50 mb-6 text-lg leading-relaxed">
+                        O Dr. Gabriel Baião é médico especialista no Tratamento da Dor, com foco em diagnósticos
+                        precisos e abordagens terapêuticas modernas. Seu principal objetivo é investigar a raiz do
+                        problema, oferecendo um cuidado humano, empático e totalmente individualizado para cada
+                        paciente.
+                    </p>
+
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 text-medical-400 flex-shrink-0"></i>
+                            <span class="text-lg">Especialista em Tratamento da Dor</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 text-medical-400 flex-shrink-0"></i>
+                            <span class="text-lg">Foco em Procedimentos Minimamente Invasivos</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 text-medical-400 flex-shrink-0"></i>
+                            <span class="text-lg">CRM-PI 8871</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMO FUNCIONA (Passo a Passo) -->
+    <section class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Como funciona o seu caminho para o
+                    alívio:</h2>
+                <p class="text-lg text-slate-600">Um processo simples, focado no seu bem-estar desde o primeiro contato.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+                <!-- Linha conectora (Desktop) -->
+                <div class="hidden md:block absolute top-12 left-1/6 right-1/6 h-0.5 bg-medical-200 z-0"></div>
+
+                <!-- Passo 1 -->
+                <div class="relative z-10 flex flex-col items-center text-center">
+                    <div
+                        class="w-24 h-24 bg-white rounded-full flex items-center justify-center shadow-lg border-4 border-medical-50 text-medical-600 mb-6">
+                        <i data-lucide="calendar-clock" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">1. Agendamento Rápido</h3>
+                    <p class="text-slate-600">Você entra em contato pelo WhatsApp e nossa equipe agenda o melhor horário
+                        para sua consulta em Bom Jesus.</p>
+                </div>
+
+                <!-- Passo 2 -->
+                <div class="relative z-10 flex flex-col items-center text-center">
+                    <div
+                        class="w-24 h-24 bg-medical-600 rounded-full flex items-center justify-center shadow-lg border-4 border-medical-100 text-white mb-6">
+                        <i data-lucide="stethoscope" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">2. Avaliação Detalhada</h3>
+                    <p class="text-slate-600">O Dr. Gabriel fará uma escuta atenta da sua história e exames físicos
+                        minuciosos para descobrir a origem exata da dor.</p>
+                </div>
+
+                <!-- Passo 3 -->
+                <div class="relative z-10 flex flex-col items-center text-center">
+                    <div
+                        class="w-24 h-24 bg-white rounded-full flex items-center justify-center shadow-lg border-4 border-medical-50 text-medical-600 mb-6">
+                        <i data-lucide="activity-square" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">3. Plano de Tratamento</h3>
+                    <p class="text-slate-600">Criação de um protocolo personalizado, seja com medicamentos, bloqueios
+                        guiados ou terapias minimamente invasivas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCALIZAÇÃO -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-slate-50 rounded-3xl overflow-hidden shadow-xl border border-slate-100">
+                <div class="grid grid-cols-1 lg:grid-cols-2">
+                    <!-- Informações de Contato -->
+                    <div class="p-10 md:p-14 flex flex-col justify-center">
+                        <div class="mb-8">
+                            <!-- LOCALIDADE: Troque "Bom Jesus" ao criar novas páginas -->
+                            <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Atendimento em <br/>Bom Jesus - PI
+                            </h2>
+                            <p class="text-lg text-slate-600">Nosso consultório está pronto para receber você com
+                                conforto, acessibilidade e tecnologia.</p>
+                        </div>
+
+                        <div class="space-y-6 mb-10">
+                            <!-- LOCALIDADE: Troque o endereço de Bom Jesus -->
+                            <div class="flex items-start gap-4">
+                                <div class="bg-medical-100 p-3 rounded-full text-medical-600 shrink-0">
+                                    <i data-lucide="map-pin" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900">Endereço</h4>
+                                    <p class="text-slate-600">Av. Getulio Vargas, 857 - Centro<br>Bom Jesus - PI, 64900-000</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="bg-medical-100 p-3 rounded-full text-medical-600 shrink-0">
+                                    <i data-lucide="clock" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900">Horário de Atendimento</h4>
+                                    <!-- HORÁRIO: Ajuste conforme necessário -->
+                                    <p class="text-slate-600">Segunda a Sexta, das 08h às 18h</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="https://wa.me/5589981396444?text=Ol%C3%A1,%20vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Gabriel%20Bai%C3%A3o%20em%20Bom%20Jesus" target="_blank"
+                            class="inline-flex justify-center items-center gap-2 bg-whatsapp-500 hover:bg-whatsapp-600 text-white px-8 py-4 rounded-full text-lg font-bold transition-colors w-full sm:w-auto shadow-lg">
+                            <i data-lucide="calendar" class="w-6 h-6"></i>
+                            Agendar minha avaliação agora
+                        </a>
+                    </div>
+
+                    <!-- Mapa do Google Maps -->
+                    <div class="h-[400px] lg:h-auto w-full bg-slate-200">
+                        <!-- LOCALIDADE: Troque o link do iFrame para o mapa correto de cada cidade -->
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d540.9530617069331!2d-44.35952188713322!3d-9.072990284774473!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt-BR!2sbr!4v1771606790086!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <!-- Marca -->
+                <div class="col-span-1 lg:col-span-2">
+                    <div class="flex items-center gap-2 mb-4">
+                        <img src="./src/gb-logo-branca.png" alt="Médico Especialista em Dor"
+                        class="w-10">
+                        <h2 class="text-xl font-bold text-white">Dr. Gabriel Baião</h2>
+                    </div>
+                    <p class="text-sm mb-4 max-w-md">
+                        Médico Especialista em Tratamento da Dor. Devolvendo qualidade de vida através de diagnósticos
+                        precisos e tratamentos modernos.
+                    </p>
+                    <p class="text-xs text-slate-500 max-w-md">
+                        Aviso: As informações nesta página têm caráter informativo e não substituem a consulta médica
+                        presencial e individualizada.
+                    </p>
+                </div>
+
+                <!-- Contato -->
+                <div>
+                    <h3 class="text-white font-bold mb-4">Contato</h3>
+                    <ul class="space-y-2 text-sm">
+                        <!-- LINK WHATSAPP: Troque o número -->
+                        <li><a href="https://wa.me/5589981396444?text=Ol%C3%A1,%20vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Gabriel%20Bai%C3%A3o%20em%20Bom%20Jesus"
+                                class="hover:text-medical-400 transition-colors">WhatsApp: (89) 98139-6444</a></li>
+                    </ul>
+                </div>
+
+                <!-- Redes Sociais -->
+                <div>
+                    <h3 class="text-white font-bold mb-4">Siga nas redes</h3>
+                    <div class="flex gap-4">
+                        <!-- LINKS SOCIAIS: Troque os links aqui -->
+                        <a href="https://www.instagram.com/drgabrielbaiao/"
+                            class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-medical-600 hover:text-white transition-colors">
+                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61571981930739"
+                            class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-medical-600 hover:text-white transition-colors">
+                            <i data-lucide="facebook" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs">
+                <p>&copy; 2026 Dr. Gabriel Baião. Todos os direitos reservados.</p>
+                <!-- DADOS MÉDICOS: Atualize aqui também -->
+                <p>CRM-PI 8871</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script para carregar os ícones (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        // Inicializa os ícones
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
